@@ -8,10 +8,11 @@
   [![Profile](https://img.shields.io/badge/Verified_Profile-Sandesh_Agrawal-8b5cf6?style=for-the-badge&logo=superuser&logoColor=white)](https://www.sandeshagrawal.tech/sandesh-agrawal)
   [![Brand Partnerships](https://img.shields.io/badge/Brands_%26_Media_Kit-Open_Now-10b981?style=for-the-badge&logo=handshake&logoColor=white)](https://www.sandeshagrawal.tech/brands)
   [![Developer Site](https://img.shields.io/badge/GitHub_Pages-29sandesh.github.io-00f0ff?style=for-the-badge&logo=github&logoColor=black)](https://29sandesh.github.io/)
-  [![Instagram](https://img.shields.io/badge/Instagram-85K+_Followers-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sandeshyaar/)
+  [![Instagram](https://img.shields.io/badge/Instagram-95.7K+_Followers-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sandeshyaar/)
+  [![YouTube](https://img.shields.io/badge/YouTube-1.53K+_Subs_•_210K+_28d-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@sandeshyaar)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sandeshagrawal29/)
 
-  <p><strong>Sandesh Agrawal</strong> is an Indian Full-Stack Software Developer (IPS Academy Indore, ex-Axipays, Codehtml.in) and 12M+ Reach Tech &amp; AI Creator known online as <strong>@sandeshyaar</strong>.</p>
+  <p><strong>Sandesh Agrawal</strong> is an Indian Full-Stack Software Developer (IPS Academy Indore, ex-Axipays, Codehtml.in) and Tech Simplicity Creator known online as <strong>@sandeshyaar</strong> — making complex AI, software, and modern consumer tech feel simple and smooth across 95.7K+ Instagram followers (7.0M+ 30-day views) and YouTube (210K+ 28-day views).</p>
 
 </div>
 
@@ -21,11 +22,11 @@
 
 - **Official Home:** [https://www.sandeshagrawal.tech/](https://www.sandeshagrawal.tech/)
 - **Verified Entity Profile:** [https://www.sandeshagrawal.tech/sandesh-agrawal](https://www.sandeshagrawal.tech/sandesh-agrawal)
-- **For Brands & Sponsors:** [https://www.sandeshagrawal.tech/brands](https://www.sandeshagrawal.tech/brands)
-- **Creator Media Kit (12M+ Reach, 99.4% Discovery):** [https://www.sandeshagrawal.tech/media-kit](https://www.sandeshagrawal.tech/media-kit)
+- **For Brands & Partners:** [https://www.sandeshagrawal.tech/brands](https://www.sandeshagrawal.tech/brands)
+- **Creator Media Kit (95.7K+ IG, 7.0M+ Monthly Views):** [https://www.sandeshagrawal.tech/media-kit](https://www.sandeshagrawal.tech/media-kit)
 - **Engineering & Growth Services (Codehtml.in):** [https://www.sandeshagrawal.tech/services](https://www.sandeshagrawal.tech/services)
 - **Case Studies:** [https://www.sandeshagrawal.tech/case-studies](https://www.sandeshagrawal.tech/case-studies)
-- **Indore Studio & Verified Google Maps:** [https://www.sandeshagrawal.tech/indore](https://www.sandeshagrawal.tech/indore)
+- **Indore Creative Studio:** [https://www.sandeshagrawal.tech/indore](https://www.sandeshagrawal.tech/indore)
 
 ---
 
@@ -33,9 +34,10 @@
 
 | Dimension | Verified Milestone | Source |
 | :--- | :--- | :--- |
-| **Total Creator Reach** | **12 Million+ Impressions** (`4.5M+` Monthly) | [Case Studies](https://www.sandeshagrawal.tech/case-studies) |
-| **Community Footprint** | **80K+ Instagram • 70K+ Threads • 2.1K+ LinkedIn** | [@sandeshyaar Media Kit](https://www.sandeshagrawal.tech/media-kit) |
-| **Peak Non-Follower Discovery** | **99.4%** (`5.21M` Unique Viewers on Single Reel) | [Instagram Breakdown](https://www.sandeshagrawal.tech/blog/how-honey-singh-casa-tupka-hit-6m-views) |
+| **30-Day Instagram Reach** | **6.99M+ Views (`4.1M+` Unique Viewers, `90%` Non-Followers)** | [@sandeshyaar Media Kit](https://www.sandeshagrawal.tech/media-kit) |
+| **30-Day IG Engagement** | **1.2M+ Interactions (`645K+` Engaged Accounts • `105.4K+` Profile Activity)** | [@sandeshyaar Media Kit](https://www.sandeshagrawal.tech/media-kit) |
+| **Core Communities** | **95,695+ Instagram • 1,532+ YouTube (`210K+` 28-Day Views)** | [Official Media Kit](https://www.sandeshagrawal.tech/media-kit) |
+| **Peak Single-Reel Discovery** | **99.4%** (`5.21M` Unique Viewers on Single Reel) | [Instagram Breakdown](https://www.sandeshagrawal.tech/blog/how-honey-singh-casa-tupka-hit-6m-views) |
 | **Tool Bookmark Intent** | **36,068 Saves & 18,152 Comments** (`447K` Views) | [App & Tool Saves Proof](https://www.sandeshagrawal.tech/blog/how-sandeshyaar-drives-app-installs-and-36k-tool-saves) |
 | **Software Production** | **Swigato India (1,115+ pSEO Routes), Codehtml.in, Axipays** | [Engineering Services](https://www.sandeshagrawal.tech/services) |
 
@@ -44,7 +46,7 @@
 ### Featured Open-Source & Production Builds
 
 - **[Swigato India](https://swigatoindia.in/)** — 0% Commission Food Discovery & 1,115+ pSEO City Routes
-- **[Codehtml.in](https://codehtml.in/)** — Bespoke Full-Stack Software & Web Studio in Indore ([Google Maps](https://maps.app.goo.gl/kH8LLzZG9f7C1UPB6))
+- **[Codehtml.in](https://codehtml.in/)** — Bespoke Full-Stack Software & Web Studio in Indore
 - **[SLCC Construction](https://slcc.in/)** — Enterprise Civil Infrastructure & 3D Blueprint Portal
 - **[Alaya Realty](https://alayarealty.in/)** — Luxury Real Estate Consultancy Portal (Indore & Dubai)
 - **[AUSTON](https://github.com/29Sandesh/auston)** & **[SHADOW-RECON](https://github.com/29Sandesh/shadow-recon)** — Windows Security & B2B OSINT Tooling
