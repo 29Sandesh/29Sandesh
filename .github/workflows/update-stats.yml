@@ -19,7 +19,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=29Sandesh&show_icons=true&theme=radical&hide_border=true&count_private=true
+          options: username=SandeshYaar&show_icons=true&theme=radical&hide_border=true&count_private=true
           path: profile/stats.svg
           token: ${{ secrets.PAT_TOKEN }}
 
@@ -27,7 +27,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=29Sandesh&layout=compact&theme=radical&hide_border=true&count_private=true
+          options: username=SandeshYaar&layout=compact&theme=radical&hide_border=true&count_private=true
           path: profile/top-langs.svg
           token: ${{ secrets.PAT_TOKEN }}
 
