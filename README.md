@@ -1,20 +1,28 @@
 ```yaml
 sandeshyaar@github
-────────────────────────────
+─────────────────────────────
 Kernel:       Full-Stack Developer + AI & 3D Video Builder
 Location:     Indore, India
 Languages:    TypeScript, Python, JavaScript, HTML/CSS
 Stack:        Next.js, Three.js, Remotion, Blender, MCP
 
-- Contact
-  Email:      29.sandesh.work@gmail.com
+- Identity
+  Name:       Sandesh Agrawal (SandeshYaar / @sandeshyaar)
   Website:    https://www.sandeshagrawal.tech
-  LinkedIn:   linkedin.com/in/sandeshyaar
+  Links:      https://www.sandeshagrawal.tech/links
 
 - Highlights
   Contributions: 1,000+ in the last year
   Focus:         AI Agents, 3D/Video Automation, SaaS
 ```
+
+### Official Links — Sandesh Agrawal (SandeshYaar)
+
+- **[SandeshYaar Official Website](https://www.sandeshagrawal.tech/)** — Full-Stack Developer & Tech Simplicity Creator
+- **[SandeshYaar Official Links](https://www.sandeshagrawal.tech/links)** — All verified social profiles, media kit & projects
+- **[Sandesh Agrawal — Verified Profile & Biography](https://www.sandeshagrawal.tech/sandesh-agrawal)** — IPS Academy Indore, ex-Axipays, Codehtml.in & Swigato India
+- **[Official Media Kit](https://www.sandeshagrawal.tech/media-kit)** · **[Brand Partnerships](https://www.sandeshagrawal.tech/brands)** · **[Case Studies](https://www.sandeshagrawal.tech/case-studies)**
+- **Socials:** [Instagram (@sandeshyaar)](https://www.instagram.com/sandeshyaar/) · [YouTube (@sandeshyaar)](https://www.youtube.com/@sandeshyaar) · [Threads (@sandeshyaar)](https://www.threads.net/@sandeshyaar) · [LinkedIn (Sandesh Agrawal)](https://www.linkedin.com/in/sandeshagrawal29/)
 
 ```text
 ~/featured-builds
